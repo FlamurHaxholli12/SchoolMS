@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<h2>Admin Dashboard</h2>
+
+<h4>Mirë se erdhe @User.Identity?.Name 👋</h4>
+
+<p>Roli juaj është: <strong>@User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value</strong></p>
+
+<a asp-controller="Account"
+   asp-action="Logout"
+   class="btn btn-danger">
+    Logout
+</a>
+
+<a asp-controller="Users"
+   asp-action="Index"
+   class="btn btn-primary">
+
+    Manage Users
+
+</a>

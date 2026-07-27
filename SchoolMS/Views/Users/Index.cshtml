@@ -1,0 +1,59 @@
+﻿@model List<SchoolMS.Models.User>
+
+
+<h2>Users</h2>
+
+
+<a asp-action="Create"
+   class="btn btn-success">
+    Create User
+</a>
+
+
+
+<table class="table mt-3">
+
+    <tr>
+
+        <th>
+            Username
+        </th>
+
+        <th>
+            Role
+        </th>
+
+        <th>
+            Active
+        </th>
+
+    </tr>
+
+
+
+    @foreach (var user in Model)
+    {
+
+        <tr>
+
+            <td>
+                @user.Username
+            </td>
+
+
+            <td>
+                @user.Role
+            </td>
+
+
+            <td>
+                @(user.IsActive ? "Yes" : "No")
+            </td>
+
+
+        </tr>
+
+    }
+
+
+</table>
